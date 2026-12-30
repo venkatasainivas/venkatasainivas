@@ -1,3 +1,4 @@
+Futuristic AI Engineer Portfolio Banner.png
 # Hi, I'm Venkata Sai Nivas Gandla 👋
 
 ### Aspiring AI/ML Engineer | LLM Engineering | Backend Development
